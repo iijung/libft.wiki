@@ -2,4 +2,4 @@ Welcome to the libft wiki!
 
 - [Mandatory - Part1](https://github.com/iijung/libft/wiki/Manatory-%E2%80%90-Part1)
 - [Mandatory - Part2](https://github.com/iijung/libft/wiki/Manatory-%E2%80%90-Part2)
-- [Bonus](#Bonus)
+- [Bonus](https://github.com/iijung/libft/wiki/Bonus)
