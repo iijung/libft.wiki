@@ -2,8 +2,8 @@
 ```c
 int ft_atoi(const char *str);
 ```
-- `man atoi`
-- `man strtol`
+- see `man atoi`
+- see `man strtol`
 
 # Allocation
 ```c
