@@ -1,3 +1,10 @@
+# Convert
+```c
+int ft_atoi(const char *str);
+```
+- `man atoi`
+- `man strtol`
+
 # Allocation
 ```c
 void *ft_calloc(size_t count, size_t size);
@@ -68,5 +75,4 @@ int    ft_toupper(int c);
 int    ft_tolower(int c);
 
 size_t ft_strlen(const char *s);
-int    ft_atoi(const char *str);
 ```
