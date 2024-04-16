@@ -57,7 +57,7 @@ int ft_strncmp(const char *s1, const char *s2, size_t n);
 - `memcmp` : 메모리1과 메모리2를 n만큼 비교 (메모리 1에서 NULL을 만나도 동작함)
 - `strncmp` : 문자열1과 문자열2를 n 만큼 비교 (메모리 1에서 NULL을 만나면 0 반환)
 
-# etc
+# ETC
 ```c
 int    ft_isalpha(int c);
 int    ft_isdigit(int c);
